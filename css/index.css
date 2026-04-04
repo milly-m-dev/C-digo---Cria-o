@@ -1,0 +1,33 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+  border-radius: 50px; /* Menu com pontas ovais */
+  display: flex;
+  justify-content: center;
+}
+
+body {
+    background: url(./../img/imagem\ de\ fundo.jpeg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+li a:hover {
+  background-color: #555;
+  color: #38bdf8; /* Cor de destaque (amarelo) */
+}
